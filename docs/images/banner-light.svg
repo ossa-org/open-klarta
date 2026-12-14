@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" font-family="ui-rounded, 'SF Pro Rounded', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+  <title>Open Klarta. Your Klarta, next to the things in your home</title>
+  <desc>A humidifier, an air purifier, a phone and Open Home connect to the Open Klarta mark, a drop of water cut into the stripes of a wasp.</desc>
+  <style>
+    .home { stroke-dasharray: 1; animation: arrive .9s ease-out both }
+    .light { animation: wake .3s ease-out both }
+    .you { animation: greet .5s ease-out 2.9s both }
+    @keyframes arrive { from { stroke-dashoffset: 1; opacity: 0 } 1% { opacity: 1 } to { stroke-dashoffset: 0; opacity: 1 } }
+    @keyframes wake { from { fill: #A83410 } to { fill: #FFFFFF } }
+    @keyframes greet { from { fill: #A83410; color: #A83410 } to { fill: #2B0B02; color: #2B0B02 } }
+    @media (prefers-reduced-motion: reduce) { .home, .light, .you { animation: none } }
+  </style>
+  <clipPath id="card"><rect width="1200" height="460" rx="24"/></clipPath>
+  <rect width="1200" height="460" rx="24" fill="#FF5C28"/>
+  <g clip-path="url(#card)">
+    <g fill="none" stroke="#2B0B02" stroke-width="8">
+      <path class="home" style="animation-delay:1.7s" pathLength="1" d="M160 192 C160 232 180 250 220 250 C320 250 420 250 545 250"/><path class="home" style="animation-delay:1.7s" pathLength="1" d="M1040 192 C1040 232 1020 250 980 250 C880 250 780 250 655 250"/><path class="home" style="animation-delay:1.9s" pathLength="1" d="M360 192 C360 232 380 250 420 250 C460 250 500 250 545 250"/><path class="home" style="animation-delay:1.9s" pathLength="1" d="M840 192 C840 232 820 250 780 250 C740 250 700 250 655 250"/>
+    </g>
+    <g transform="translate(160 140)" fill="#2B0B02" color="#2B0B02"><rect x="-24" y="-40" width="48" height="11" rx="5.5"/><path d="M-22 -21H22C36 -21 44 -13 44 1V22C44 36 36 44 22 44H-22C-36 44 -44 36 -44 22V1C-44 -13 -36 -21 -22 -21Z"/><path d="M-28 2V21M-14 2V21M14 2V21M28 2V21" stroke="#FF5C28" stroke-width="6" stroke-linecap="round"/><circle class="light" style="animation-delay:2.6s" cy="11.5" r="7" fill="#FFFFFF"/></g>
+    <g transform="translate(360 140)" fill="#2B0B02" color="#2B0B02"><rect x="-30" y="-44" width="60" height="80" rx="13"/><circle cy="-20" r="13" fill="#FF5C28"/><rect x="-34" y="38" width="68" height="7" rx="3.5"/><circle class="light" style="animation-delay:2.75s" cy="-20" r="7" fill="#FFFFFF"/></g>
+    <g transform="translate(840 140)" fill="#2B0B02" color="#2B0B02"><rect x="-26" y="-44" width="52" height="88" rx="13"/><rect x="-17" y="-34" width="34" height="56" rx="4" fill="#FF5C28"/><circle class="light" style="animation-delay:2.75s" cy="-6" r="7" fill="#FFFFFF"/></g>
+    <g transform="translate(1040 140)" fill="#2B0B02" color="#2B0B02"><g transform="scale(.4) translate(-120 -120)"><path fill-rule="evenodd" d="M134 16L204 72C214 80 218 88 218 100V200C218 220 208 230 188 230H180V214A60 52 0 0 0 60 214V230H52C32 230 22 220 22 200V100C22 88 26 80 36 72L106 16C115 9 125 9 134 16ZM120 80A31 31 0 1 0 120 142A31 31 0 1 0 120 80Z"/></g><circle class="light" style="animation-delay:2.6s" cy="-3.6" r="7" fill="#FFFFFF"/></g>
+    <g class="you" transform="translate(492 93) scale(.9)" fill="#2B0B02" color="#2B0B02"><path stroke="currentColor" stroke-width="10" stroke-linejoin="round" d="M132 27C156 61 195 98 197 138H43C45 98 84 61 108 27C114 18 126 18 132 27ZM43.66 164H196.34A78 78 0 0 1 189.2 184H50.8A78 78 0 0 1 43.66 164ZM72.67 210H167.32999999999998A78 78 0 0 1 72.67 210Z"/></g>
+  </g>
+  <g transform="translate(411.24 342) scale(0.52)"><g fill="none" stroke="#2B0B02" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0)"><rect width="54" height="64" rx="27"/></g><g transform="translate(82 0)"><rect width="54" height="64" rx="27"/><path d="M0 27V90"/></g><g transform="translate(164 0)"><path d="M0 32H54V27A27 27 0 0 0 0 27V37A27 27 0 0 0 27 64C38 64 46 60 51 53"/></g><g transform="translate(246 0)"><path d="M0 0V64"/><path d="M0 27A27 27 0 0 1 54 27V64"/></g><g transform="translate(364 0)"><path d="M0 -30V64M42 0L0 36M15 24L44 64"/></g><g transform="translate(434 0)"><path d="M0 -30V64"/></g><g transform="translate(464 0)"><rect width="54" height="64" rx="27"/><path d="M54 0V64"/></g><g transform="translate(546 0)"><path d="M0 0V64M0 27A27 27 0 0 1 27 0C31 0 34 1 37 3"/></g><g transform="translate(608 0)"><path d="M14 -20V46A18 18 0 0 0 32 64H36M0 0H36"/></g><g transform="translate(672 0)"><rect width="54" height="64" rx="27"/><path d="M54 0V64"/></g></g></g>
+  <text x="600" y="425" font-size="24" font-weight="500" fill="#2B0B02">Your Klarta, next to the things in your home</text>
+</svg>
